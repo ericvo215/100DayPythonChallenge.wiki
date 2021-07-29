@@ -12,13 +12,17 @@ Welcome to the 100DayPythonChallenge wiki!
 
 ![](https://i.imgur.com/3gH00oF.png?1)
 
-## Day 20 - Snake Game using Turtle, Snake, Scoreboard
+## Day 20 - Snake Game using Turtle
 
 ![](https://i.imgur.com/ECWsoBX.png?1)
 
 ## Day 22 - Pong Game
 
 ![](https://i.imgur.com/wTjUkNM.png?3)
+
+## Day 23 - Turtle Crossing Game using Turtle
+
+![](https://i.imgur.com/L2BWxGh.png?1)
 
 
 
