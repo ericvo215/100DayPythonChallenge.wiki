@@ -28,5 +28,9 @@ Welcome to the 100DayPythonChallenge wiki!
 
 ![](https://i.imgur.com/tp5lCoT.png?1)
 
+## Day 25 - CSV Squirrel in Central Park Census using Pandas
+
+![](https://i.imgur.com/LXr7pi3.png?1)
+
 
 
