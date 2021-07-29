@@ -24,5 +24,9 @@ Welcome to the 100DayPythonChallenge wiki!
 
 ![](https://i.imgur.com/L2BWxGh.png?1)
 
+## Day 24 - Read, Write Files
+
+![](https://i.imgur.com/tp5lCoT.png?1)
+
 
 
