@@ -32,5 +32,9 @@ Welcome to the 100DayPythonChallenge wiki!
 
 ![](https://i.imgur.com/LXr7pi3.png?1)
 
+## Day 26 - List Comprehensions
+
+![](https://i.imgur.com/DE1MgVj.png?1)
+
 
 
