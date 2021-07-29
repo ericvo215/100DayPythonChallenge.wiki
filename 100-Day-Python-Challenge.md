@@ -48,5 +48,9 @@ Welcome to the 100DayPythonChallenge wiki!
 
 ![](https://i.imgur.com/dy4o6vT.png?1)
 
+## Day 30 - Error Handling
+
+![](https://i.imgur.com/vvgdjX0.png?1)
+
 
 
