@@ -52,5 +52,9 @@ Welcome to the 100DayPythonChallenge wiki!
 
 ![](https://i.imgur.com/vvgdjX0.png?1)
 
+## Day 31 - Flashcard to Learn French using Tkinter, Pandas, and Random
+
+![](https://i.imgur.com/IAZHL4G.png?1)
+
 
 
