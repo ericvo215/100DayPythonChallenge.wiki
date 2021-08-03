@@ -68,5 +68,9 @@ Welcome to the 100DayPythonChallenge wiki!
 
 ![](https://i.imgur.com/IlBGVia.png?1)
 
+## Day 35 - Rain Text Alert using weather API, Twilio, requests
+
+![](https://i.imgur.com/3UllktM.jpg?1)
+
 
 
