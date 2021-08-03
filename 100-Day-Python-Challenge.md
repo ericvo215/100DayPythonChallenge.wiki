@@ -56,5 +56,9 @@ Welcome to the 100DayPythonChallenge wiki!
 
 ![](https://i.imgur.com/IAZHL4G.png?1)
 
+## Day 32 - Sending Emails and Manage Dates using SMTPlib, Pandas, Datetime, Random
+
+![](https://i.imgur.com/6nygOko.png?1)
+
 
 
