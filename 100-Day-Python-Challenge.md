@@ -60,9 +60,13 @@ Welcome to the 100DayPythonChallenge wiki!
 
 ![](https://i.imgur.com/6nygOko.png?1)
 
-## Day 33 - Kanye West Quotes and IIS Overhead Notifier using Requests
+## Day 33 - Kanye West Quotes and IIS Overhead Notifier using Requests, Kanye.rest API, open-notify.org/iss-now.json API
 
 ![](https://i.imgur.com/SOX4LDf.png?1)  ![](https://i.imgur.com/1fNd6o0.png)
+
+## Day 34 - GUI Quiz App using requests, opentdb API
+
+![](https://i.imgur.com/IlBGVia.png?1)
 
 
 
