@@ -62,7 +62,7 @@ Welcome to the 100DayPythonChallenge wiki!
 
 ## Day 33 - Kanye West Quotes and IIS Overhead Notifier using Requests
 
-![](https://i.imgur.com/SOX4LDf.png?1)  ![](https://imgur.com/1fNd6o0)
+![](https://i.imgur.com/SOX4LDf.png?1)  ![](https://i.imgur.com/1fNd6o0.png)
 
 
 
