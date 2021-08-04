@@ -80,5 +80,9 @@ Welcome to the 100DayPythonChallenge wiki!
 
 ![](https://i.imgur.com/mzYMFEr.png?1)
 
+## Day 38 - Nutritionix with Excel using Requests, Nutritionix API, Sheety API, Google Sheets
+
+![](https://i.imgur.com/GbTO2kE.png?1)
+
 
 
