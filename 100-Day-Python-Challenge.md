@@ -76,5 +76,9 @@ Welcome to the 100DayPythonChallenge wiki!
 
 ![](https://i.imgur.com/y4iXCRb.png?1)
 
+## Day 37 - Habit Tracking using Requests, pixe.la API & endpoints
+
+![](https://i.imgur.com/mzYMFEr.png?1)
+
 
 
