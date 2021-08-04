@@ -84,5 +84,9 @@ Welcome to the 100DayPythonChallenge wiki!
 
 ![](https://i.imgur.com/GbTO2kE.png?1)
 
+## Day 44 - Web Foundation - Intermediate CSS using HTML, CSS
+
+![](https://i.imgur.com/8KTAVPa.png?1)
+
 
 
