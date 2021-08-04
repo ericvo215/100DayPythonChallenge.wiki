@@ -96,5 +96,9 @@ Welcome to the 100DayPythonChallenge wiki!
 
 ![](https://i.imgur.com/fhwhqSA.png?1)
 
+## Day 47 - Amazon Price Tracker using Requests, Beautiful Soup
+
+![](https://i.imgur.com/XpkItxh.png?1)
+
 
 
