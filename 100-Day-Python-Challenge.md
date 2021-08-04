@@ -88,5 +88,9 @@ Welcome to the 100DayPythonChallenge wiki!
 
 ![](https://i.imgur.com/8KTAVPa.png?1)
 
+## Day 45 - Web Scraping 100 Top Movies using Requests, Beautiful Soup
+
+![](https://i.imgur.com/SAYGYUE.png?1)
+
 
 
