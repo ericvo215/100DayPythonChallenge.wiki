@@ -92,5 +92,9 @@ Welcome to the 100DayPythonChallenge wiki!
 
 ![](https://i.imgur.com/SAYGYUE.png?1)
 
+## Day 46 - Spotify Playlist Generator with Billboard Top Music using Requests, Beautiful Soup, Spotipy API
+
+![](https://i.imgur.com/fhwhqSA.png?1)
+
 
 
