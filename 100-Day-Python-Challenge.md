@@ -108,5 +108,11 @@ Welcome to the 100DayPythonChallenge wiki!
 
 ![](https://i.imgur.com/5V6c6TO.png)
 
+## Day 51 - Internet Speed Twitter Bot using Selenium, webdriver
+
+![](https://i.imgur.com/yeGpiGU.png?1)
+
+
+
 
 
