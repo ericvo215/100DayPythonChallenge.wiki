@@ -104,5 +104,9 @@ Welcome to the 100DayPythonChallenge wiki!
 
 ![](https://i.imgur.com/2uRk3Nz.png?1)
 
+## Day 49 - LinkedIn Automating Job Applications using Selenium, Webdriver, Keys, Exceptions
+
+![](https://i.imgur.com/5V6c6TO.png)
+
 
 
