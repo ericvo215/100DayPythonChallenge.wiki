@@ -112,7 +112,9 @@ Welcome to the 100DayPythonChallenge wiki!
 
 ![](https://i.imgur.com/yeGpiGU.png?1)
 
+## Day 52 - Instagram Followers Bot using Selenium, webdriver, Keys, Element Click Intercepted Exception
 
+![](https://i.imgur.com/ISk5qnT.png?1)
 
 
 
