@@ -100,7 +100,7 @@ Welcome to the 100DayPythonChallenge wiki!
 
 ![](https://i.imgur.com/XpkItxh.png?1)
 
-## Day 48 - Amazon Price Tracker using Selenium
+## Day 48 - Automated Cookie Clicker Player using Selenium
 
 ![](https://i.imgur.com/2uRk3Nz.png?1)
 
